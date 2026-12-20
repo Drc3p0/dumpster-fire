@@ -3,4 +3,4 @@ Build your own little dumpster fire with this PCB, which can be an SAO or wearab
 
 <img width="607" height="730" alt="Screenshot 2026-12-20 at 12 43 56 AM" src="https://github.com/user-attachments/assets/74ad88fb-282a-4dfd-87a7-ef7515fb04f1" />
 
-<img width="3024" height="3374" alt="IMG_8162" src="https://github.com/user-attachments/assets/9ee124a1-5577-49bd-9be5-0a1af46f25f3" />
+<img width="654" height="730" alt="IMG_8162" src="https://github.com/user-attachments/assets/5e7fa5f7-b027-44d7-b255-f5e3de074445" />
